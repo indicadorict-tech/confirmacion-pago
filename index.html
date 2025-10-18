@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud Recibida - Indicador Institucional</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+        }
+        
+        .container {
+            background: #212121;
+            border-radius: 16px;
+            padding: 35px 30px;
+            max-width: 650px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+        
+        h1 {
+            color: #FFC107;
+            font-size: 26px;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            color: #e0e0e0;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .highlight {
+            color: #FFC107;
+            font-weight: 600;
+        }
+        
+        .info-box {
+            background: #1a1a1a;
+            border-left: 4px solid #F5C842;
+            padding: 18px 20px;
+            margin: 20px 0;
+            text-align: left;
+            border-radius: 8px;
+        }
+        
+        .steps-title {
+            color: #FFC107;
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .step {
+            font-size: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #e0e0e0;
+        }
+        
+        .step:last-child {
+            margin-bottom: 0;
+        }
+        
+        .step-number {
+            background: #F5C842;
+            color: #000;
+            font-weight: 700;
+            padding: 3px 9px;
+            border-radius: 5px;
+            font-size: 13px;
+            min-width: 24px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        
+        .contact {
+            margin-top: 20px;
+            padding-top: 18px;
+            border-top: 1px solid #3a3a3a;
+            font-size: 13px;
+            color: #b0b0b0;
+        }
+        
+        .email-link {
+            color: #FFC107;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .email-link:hover {
+            color: #F5C842;
+        }
+        
+        .final-message {
+            margin-top: 18px;
+            font-size: 17px;
+            color: #FFC107;
+            font-weight: 700;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 20px;
+            }
+            
+            h1 {
+                font-size: 22px;
+            }
+            
+            .subtitle {
+                font-size: 14px;
+            }
+            
+            .step {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡Solicitud Recibida!</h1>
+        
+        <p class="subtitle">Tu suscripción al <span class="highlight">Indicador Institucional</span> ha sido recibida correctamente.</p>
+        
+        <div class="info-box">
+            <div class="steps-title">Próximos pasos:</div>
+            <div class="step">
+                <span class="step-number">1</span>
+                <span>Verificaremos tu pago en las próximas 24 horas</span>
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                <span>Te enviaremos un email de confirmación</span>
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                <span>Recibirás acceso en TradingView → indicadores / requiere invitación</span>
+            </div>
+        </div>
+        
+        <div class="contact">
+            ¿Dudas? <a href="mailto:indicadorict@gmail.com" class="email-link">indicadorict@gmail.com</a> • WhatsApp/Discord
+        </div>
+        
+        <p class="final-message">¡Vamos al siguiente nivel! 🚀</p>
+    </div>
+</body>
+</html>
